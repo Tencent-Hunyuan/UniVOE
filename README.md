@@ -39,9 +39,9 @@ object-absent video. UniVOE trains both from one backbone and, beyond the object
 
 | Model | Task | Steps | Weights | Notes |
 |---|---|---|---|---|
-| `remove-12step` (default) | removal | 12 | VACE + DiT LoRA | 12-step distilled remover, ~4× faster than `remove-50step`; also accepts mid-video references |
+| `remove-12step` (default) | removal | 12 | VACE + DiT LoRA | 12-step distilled remover |
 | `remove-50step` | removal | 50 | VACE | 50-step remover |
-| `inject-50step` | injection | 50 | VACE | injector after GRAR post-training |
+| `inject-50step` | injection | 50 | VACE | 50-step injector |
 
 **Model size.** The whole system is 23B parameters: a 14B frozen Transformer backbone, a 3B trainable
 control branch (VACE), and the text encoder / VAE. The files in the UniVOE checkpoint repository are
